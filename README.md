@@ -1,4 +1,6 @@
 # dokutrak-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-crackx17-dokutrak-mcp-683b1d91/badge.svg)](https://www.tensorblock.co/mcp/servers/github-crackx17-dokutrak-mcp-683b1d91)
+
 
 The open [MCP](https://modelcontextprotocol.io) connector for [DokuTrak](https://dokutrak.com):
 let your agent chase the documents.
